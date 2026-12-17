@@ -1,4 +1,4 @@
-# 📊 Student Performance Dashboard
+#Student Performance Dashboard
 
 A comprehensive, interactive web application designed to monitor and analyze student academic performance across multiple years (2023, 2024, and 2025). Built with Python, Streamlit, Pandas, and Plotly.
 
